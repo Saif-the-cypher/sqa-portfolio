@@ -14,7 +14,7 @@
 | Loop count | 5 |
 | Total requests | 150 |
 
-![Thread Group ](Thread-group(load-testing).png)
+![Thread Group ](screenshots/Thread-group(load-testing).png)
 
 ## Results
 
@@ -42,9 +42,9 @@
 
 ## Screenshots
 
-![Aggregate Report](Aggregate-report(load-testing).png)
-![Summary Report](summary-report(load-testing).png)
-![View Results Tree](Results-tree(load-teating).png)
+![Aggregate Report](screenshots/Aggregate-report(load-testing).png)
+![Summary Report](screenshots/summary-report(load-testing).png)
+![View Results Tree](screenshots/Results-tree(load-teating).png)
 
 ## Files
 - `load-test.jmx` – JMeter test plan
