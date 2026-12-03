@@ -71,8 +71,8 @@ Check that the API meets the targets under a normal, expected load.
 The API meets all targets under normal load. The single error and the 4.5 s
 outlier are worth monitoring but do not break the targets.
 
-![Load test – Aggregate Report](screenshots/load-aggregate.png)
-![Load test – Summary Report](screenshots/load-summary.png)
+![Load test – Aggregate Report](screenshots/Aggregate-report(load-testing).png)
+![Load test – Summary Report](screenshots/summary-report(load-testing).png)
 
 ---
 
